@@ -1,0 +1,10 @@
+Package: com.simonars.invertawall
+Name: InvertaWall
+Version: 1.0.0
+Icon: https://raw.githubusercontent.com/SimonArs/InvertaWall/main/sileo.png
+Architecture: iphoneos-arm64
+Description: Swaps light and dark variants of stock wallpapers
+Maintainer: Simon Ars
+Author: Simon Ars
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.0)
